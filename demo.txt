@@ -1,4 +1,4 @@
 Changes done by developer B
 Changes done by developer A
 testing for conflict
-testing for conflicts....
+testing for conflicts....Hellogit remote set-url origin git@github.com:bhuvan-aradhya-l/devops_B12.git
